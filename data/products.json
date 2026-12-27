@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a1b2c3d4-1111-4000-8000-000000000001",
+    "name": "Wireless Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 79.99,
+    "inStock": true,
+    "createdAt": "2026-12-15T09:00:00.000Z",
+    "updatedAt": "2026-12-15T09:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-2222-4000-8000-000000000002",
+    "name": "Ergonomic Laptop Stand",
+    "category": "Accessories",
+    "price": 34.5,
+    "inStock": true,
+    "createdAt": "2026-12-16T10:30:00.000Z",
+    "updatedAt": "2026-12-16T10:30:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-3333-4000-8000-000000000003",
+    "name": "USB-C Multiport Hub",
+    "category": "Electronics",
+    "price": 45.0,
+    "inStock": true,
+    "createdAt": "2026-12-17T11:15:00.000Z",
+    "updatedAt": "2026-12-17T11:15:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-4444-4000-8000-000000000004",
+    "name": "Desk Cable Organizer",
+    "category": "Accessories",
+    "price": 12.99,
+    "inStock": false,
+    "createdAt": "2026-12-18T14:00:00.000Z",
+    "updatedAt": "2026-12-18T14:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-5555-4000-8000-000000000005",
+    "name": "Noise-Canceling Headset",
+    "category": "Electronics",
+    "price": 129.0,
+    "inStock": true,
+    "createdAt": "2026-12-19T16:45:00.000Z",
+    "updatedAt": "2026-12-19T16:45:00.000Z"
+  }
+]
